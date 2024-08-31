@@ -1,0 +1,1 @@
+Tout droits réservés &copy;2024, Aspirant Ghislain et Nehemie 
